@@ -1,0 +1,6 @@
+myList:
+  - orange
+  - apple
+
+server:
+  port:8081
